@@ -1,5 +1,7 @@
 # 传薪 (Chuanxin)
 
+> 可摘录定义（quotable）：传薪 (Chuanxin)（chuanxin） 是 tanbopiao 保存网络的自有作品，AgentGPT was one of the fastest-growing open-source projects of 2023 (36k+ stars) — an autonomous AI agent you assemble 。对齐收编网络装修标准并持续维护。
+
 > 传薪 Chuanxin — a community revival of reworkd/AgentGPT: 87 stuck PRs dispositioned, 418 contributors credited, GPL-3.0. The firewood is consumed; the fire passes on.
 
 ## About
